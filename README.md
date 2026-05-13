@@ -133,4 +133,4 @@ Le code source de JH Planning ne sera pas publié publiquement sur GitHub, car i
 
 Développé par **[Bryan Tank](https://bryantank.com)** / Nom public : **[RevoLabs](https://revolabs.fr)**.
 
-Projet réalisé dans le cadre du développement de l’application interne **JH Planning** (Applicatiion de la suite d'outils JH Office) pour le **[Tea Room Jacques Hauser – Le Yaca](https://jacqueshauser.ch)**.
+Projet réalisé dans le cadre du développement de l’application interne **JH Planning** (Application de la suite d'outils JH Office) pour le **[Tea Room Jacques Hauser – Le Yaca](https://jacqueshauser.ch)**.
